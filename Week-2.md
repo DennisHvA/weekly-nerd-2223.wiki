@@ -12,6 +12,12 @@ Repeat
 
 Mobile first
 
+Problemen en gevolgen:
+- Geen uitleg hoe een component werkt > geen technisch idee
+- Geen standaard formaten gebruikt in het design > developers wijken of om het passend te maken
+- Niet de goede / genoeg bestanden > Extra tijd kwijt om te converteren
+- Afbeeldingen verkeerd bijgesneden > zelf doen
+
 Tips: 
 - Verbeter de workflow
 - Kijk uit eigen ervaring, ontwerpproces, feedback, 
