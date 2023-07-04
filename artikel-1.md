@@ -4,7 +4,7 @@
 
 Tijdens de minor heb ik kennis gemaakt met Svelte. Hierom leek het mij interessant om hierover iets te schrijven zodat ik andere studenten kan uitleggen dit ongeveveer is. 
 
-Welkom bij deze introductie tot Svelte, een hyped JavaScript-framework voor front-endontwikkeling. Of je nu een ervaren ontwikkelaar bent die al bekend is met andere frameworks of een beginner die net begint met front-endontwikkeling, hoop ik met dit artikel uit te leggen wat de basisprincipes van Svelte te zijn. Dit door mijn kennis die ik de afgelopen weken heb opgedaan met Svelte.
+Svelte is een hyped JavaScript-framework voor front-endontwikkeling. Of je nu een ervaren ontwikkelaar bent die al bekend is met andere frameworks of een beginner die net begint met front-endontwikkeling, hoop ik met dit artikel uit te leggen wat de basisprincipes van Svelte te zijn. Dit door mijn kennis die ik de afgelopen weken heb opgedaan met Svelte.
 
 ## Wat is Svelte?
 
