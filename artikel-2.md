@@ -64,4 +64,11 @@ Het dialog-element wordt momenteel ondersteund door de meeste moderne browsers, 
 
 Het HTML dialog-element is erg handig voor het maken van interactieve pop-ups in webpagina's. Door het gebruik van dit element kan je op een standaard manier dialoogvensters maken die informatie laten zien, intercatie vereisen of bepaalde taken uitvoeren. Met de juiste styling en interactiebeheer kan het dialog-element een intuïtieve en aantrekkelijke gebruikerservaring bieden. Hoewel de ondersteuning van browsers kan variëren, is het een handig element die goed werkt.
 
+## Bronnen
+
+* Mozilla Developer Network (MDN) - Dialog element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog
+* CSS-Tricks - The HTML dialog Element: https://css-tricks.com/the-html-dialog-element/
+* Can I use - Browser support for dialog element: https://caniuse.com/dialog
+* Weekly nerd: Hidde de Vries
+
 
