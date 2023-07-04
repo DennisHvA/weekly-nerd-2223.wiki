@@ -47,9 +47,9 @@ Dit is slechts een basisvoorbeeld. GSAP biedt veel meer functies en mogelijkhede
 
 ## Bronnen:
 
-[GSAP docs](https://greensock.com/docs)Als je meer wilt leren over GSAP en alle mogelijkheden wilt verkennen, kun je de officiële documentatie van GSAP raadplegen op.
-[GSAP op CodePen](https://codepen.io/greensock): Hier vind je talloze voorbeelden van GSAP-animaties die je kunt bekijken en bestuderen.
-[GSAP YouTube-kanaal](https://www.youtube.com/user/GreenSockTV): GreenSock heeft een officieel YouTube-kanaal met video-tutorials en presentaties over GSAP en gerelateerde onderwerpen.
-[GSAP-forums](https://greensock.com/forums/): Het GSAP-forum is een handige plek om vragen te stellen en hulp te krijgen.
+* [GSAP docs](https://greensock.com/docs)Als je meer wilt leren over GSAP en alle mogelijkheden wilt verkennen, kun je de officiële documentatie van GSAP raadplegen op.
+* [GSAP op CodePen](https://codepen.io/greensock): Hier vind je talloze voorbeelden van GSAP-animaties die je kunt bekijken en bestuderen.
+* [GSAP YouTube-kanaal](https://www.youtube.com/user/GreenSockTV): GreenSock heeft een officieel YouTube-kanaal met video-tutorials en presentaties over GSAP en gerelateerde onderwerpen.
+* [GSAP-forums](https://greensock.com/forums/): Het GSAP-forum is een handige plek om vragen te stellen en hulp te krijgen.
 
 Het is belangrijk op te weten dat GSAP geen vervanging is voor CSS-animaties, maar eerder een aanvulling erop. Je kunt GSAP gebruiken om meer complexe animaties te maken of om animaties te realiseren die moeilijk te bereiken zijn met CSS alleen. Voor kleine animaties zoals een transform op een hover effect zou ik bij CSS blijven.
