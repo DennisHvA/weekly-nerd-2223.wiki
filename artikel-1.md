@@ -67,7 +67,7 @@ Na een paar weken gebruik te maken van Svelte kan ik zeggen dat het een erg fijn
 
 Svelte is een krachtig en veelbelovend framework dat het bouwen van webapplicaties vereenvoudigt en optimaliseert. Met een beetje oefening kun je snel productieve en prestatiegerichte applicaties maken. Veel plezier met het verkennen van Svelte!
 
-Bronnen:
+## Bronnen:
 
 * [Svelte website](https://svelte.dev/): De officiële website van Svelte biedt uitgebreide documentatie, tutorials en voorbeelden die zijn gebruikt om de basisprincipes van Svelte te begrijpen en te beschrijven.
 * [Svelte tutorial op de website van Svelte](https://svelte.dev/tutorial): De officiële tutorial van Svelte op hun website is een echte aanrader om meer te leren over het werken met Svelte. 
