@@ -1,8 +1,8 @@
-Het HTML dialog-element: Een interactieve pop-up voor webpagina's
+# Het HTML dialog-element: Een interactieve pop-up voor websites
 
 Het HTML dialog-element is een handig hulpmiddel voor het creëren van interactieve pop-ups in webpagina's. Met dit element kan je eenvoudig dialoogvensters maken die informatie laten zien, interactie vereisen of bepaalde taken uitvoeren. Het dialog-element biedt een gestandaardiseerde manier om deze pop-ups te maken, ongeacht het platform of de browser die wordt gebruikt.
 
-Gebruik van het dialog-element:
+## Gebruik van het dialog-element:
 
 Het dialog-element kan op verschillende manieren worden gebruikt om een dialoogvenster weer te geven. Allereerst moet het element worden toegevoegd aan de HTML van de pagina. Dit kan op de volgende manier:
 
@@ -28,7 +28,7 @@ dialogElement.open = true;
 </script>
 ```
 
-Gedrag en stijl van het dialoogvenster
+## Stijl van het dialoogvenster
 
 Het dialog-element biedt enkele handige eigenschappen om het gedrag en de stijl van het dialoogvenster aan te passen. Hier zijn enkele van de belangrijkste eigenschappen:
 
@@ -56,11 +56,11 @@ dialog::backdrop {
 
 Dit zijn enkele voorbeeldstijlen die het dialoogvenster een vaste breedte en hoogte geven, een achtergrondkleur instellen en een schaduweffect toevoegen voor een visueel aantrekkelijke weergave.
 
-Ondersteuning van browsers
+## Ondersteuning van browsers
 
 Het dialog-element wordt momenteel ondersteund door de meeste moderne browsers, waaronder Google Chrome, Mozilla Firefox en Microsoft Edge. Houd er echter rekening mee dat sommige oudere browsers mogelijk geen ondersteuning bieden voor dit element. In dergelijke gevallen is het raadzaam om een fallback optie te bieden, zoals het gebruik van een aangepast dialoogvenster of een modale overlay.
 
-Conclusie
+## Conclusie
 
 Het HTML dialog-element is erg handig voor het maken van interactieve pop-ups in webpagina's. Door het gebruik van dit element kan je op een standaard manier dialoogvensters maken die informatie laten zien, intercatie vereisen of bepaalde taken uitvoeren. Met de juiste styling en interactiebeheer kan het dialog-element een intuïtieve en aantrekkelijke gebruikerservaring bieden. Hoewel de ondersteuning van browsers kan variëren, is het een handig element die goed werkt.
 
